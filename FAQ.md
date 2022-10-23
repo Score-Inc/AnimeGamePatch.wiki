@@ -1,5 +1,3 @@
-# FAQ
-
 #### How to play again? Does i need to follow [this](https://github.com/ElaXan/AnimeGamePatch/edit/main/README.md#termux) step again?
 No. just enter command ```zex 4``` then play Anime Game
 
