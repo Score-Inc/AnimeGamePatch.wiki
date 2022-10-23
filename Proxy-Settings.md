@@ -1,13 +1,12 @@
-# Proxy Settings
 If your phone is Rooted, no need to do this. But Turn On for `Change Proxy` in Settings Script
 
-#### Mobile data
+# Mobile data
 
 go to settings and use search function, and search word `Access point Name` and click on **+**. Then enter Proxy and Port as like this picture :
 
 <img src="https://github.com/Score-Inc/AnimeGamePatch/blob/main/img/apnmobiledata.png" width="350"/>
 
-#### WiFi
+# WiFi
 For WiFi just follow this picture : <br />
 
 **Step 1**\
