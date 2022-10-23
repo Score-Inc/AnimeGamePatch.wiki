@@ -1,7 +1,7 @@
-#### Get certificate
+# Get certificate
 - You can get certificate by running `zex 2` command
 
-#### Install Certificate 
+# Install Certificate 
 - First open settings and search "CA Certificate" then follow this picture step by step<br />
 <img src="https://github.com/Score-Inc/AnimeGamePatch/blob/main/imgcert/installcert1.png" width="350"/><br />
 
